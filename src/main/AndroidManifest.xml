@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="My Application"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ConsultationsActivity"
+            android:exported="false" />
+        <activity android:name=".MessagesActivity"
+            android:exported="false" />
+
+        <activity android:name=".CategoriesActivity"
+            android:exported="false" />
+        <activity android:name=".LawsActivity"
+            android:exported="false" />
+        <activity android:name=".AddCategoryActivity"
+            android:exported="false"/>
+
+        <activity android:name=".AddLawActivity"
+            android:exported="false"/>
+        <activity android:name=".LawDetailsActivity"
+            android:exported="false"/>
+        <activity android:name=".AllLawsViewActivity"
+            android:exported="false"/>
+        <activity android:name=".AllCategoriesActivity"
+            android:exported="false"/>
+
+
+
+
+
+
+
+
+    </application>
+
+</manifest>

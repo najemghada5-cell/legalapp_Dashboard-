@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="welcome">welcome to Robin</string>
+    <string name="todo">TODO</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="already_have_an_account_sign_in">ALREADY HAVE AN ACCOUNT? SIGN IN</string>
+    <string name="jhon_smith">Jhon Smith</string>
+    <string name="california_usa">California,USA</string>
+    <string name="blance">Blance</string>
+    <string name="_10">10</string>
+    <string name="orders">orders</string>
+    <string name="to">TODO</string>
+    <string name="tod">TODO</string>
+    <string name="_00_00">00.00</string>
+    <string name="total_spant">total spant</string>
+    <string name="_000_0">000.0</string>
+    <string name="your_favourites">your favourites</string>
+    <string name="personal_information">personal information</string>
+    <string name="your_order">your order</string>
+    <string name="payment">payment</string>
+    <string name="recommended_shop">Recommended shop</string>
+    <string name="nearest_shop">Nearest Shop</string>
+    <string name="logout">logout</string>
+    <string name="profile">profile</string>
+    <string name="profile1">profile</string>
+    <string name="profilea">profile</string>
+</resources>
